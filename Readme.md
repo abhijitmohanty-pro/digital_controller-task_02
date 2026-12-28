@@ -16,7 +16,7 @@ Logic Rule
 
 Across T01–T16 in input/practice-data.csv, the output is 1 only when reset = 0, enable = 1, input_a = 1, and input_b = 1 (row T08), and 0 in all other cases.
 
-$$\text{output} = (\neg \text{reset}) \land \text{enable} \land \text{input\_a} \land \text{input\_b}$$
+
 Rules and Assumptions
 Reset (reset = 1): Active-high; forces output to 0.
 Enable (enable = 0): Keeps output at 0 without holding prior state.
