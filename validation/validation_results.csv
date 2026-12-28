@@ -1,0 +1,4 @@
+﻿test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,1,1,PASS,"reset=0, enable=1, input_a=1, input_b=1 -> 1 (matches T08)"
+T02,Missing or empty input,FLAG_MISSING,FLAG_MISSING,PASS,"Blank input_a flagged, not set to 0"
+T03,Constraint violation,INVALID_RANGE,INVALID_RANGE,PASS,input_a=2 rejected (outside 0/1)
